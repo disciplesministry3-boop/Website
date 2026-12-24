@@ -16,7 +16,7 @@
 }
 html,
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -141,7 +141,7 @@ li {
   margin-bottom: 2rem;
 }
 
-.section:nth-child(even) {
+.section:nth-child(odd) {
   background: var(--soft);
 }
 
@@ -358,6 +358,10 @@ li {
   border: 4px solid #222;
 }
 
+.mission-photo {
+  object-position: center 90%;
+}
+
 /* ---------- Footer ---------- */
 .footer {
   background: var(--primary);
@@ -382,6 +386,29 @@ button {
 .contact-links a:hover,
 button:hover {
   background: var(--hover-secondary);
+}
+
+/* ----------- Navigation Bar ---------- */
+.site-nav {
+  background: var(--primary);
+}
+.site-nav .navbar-nav {
+  margin: 0;
+}
+.site-nav .nav-item {
+  margin: 0;
+}
+.site-nav .nav-link {
+  color: var(--light);
+}
+.site-nav .nav-donate {
+  background: var(--secondary);
+  border-radius: 999px;
+  padding-inline: 1rem;
+}
+#top,
+section[id] {
+  scroll-margin-top: 70px;
 }
 
 /* ---------- Responsive Styles ---------- */
