@@ -229,6 +229,21 @@ li {
   height: 450px; /* same height as carousel for alignment */
 }
 
+.section img.fit-photo {
+  height: auto;
+  object-fit: contain;
+}
+
+.section .project-grid img,
+.section .project-grid video {
+  height: 280px;
+  object-fit: cover;
+}
+
+.section .project-grid img.fit-photo {
+  object-fit: contain;
+}
+
 /* ---------- Impact Section ---------- */
 .impact {
   background: linear-gradient(180deg, #ffffff, var(--soft));
